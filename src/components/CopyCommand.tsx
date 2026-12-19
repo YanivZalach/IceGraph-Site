@@ -5,32 +5,31 @@ interface CopyCommandProps {
 }
 
 const CopyCommand = ({ command }: CopyCommandProps) => {
-  const [hasCopied, setHasCopied] = useState(false);
+  const [status, setStatus] = useState("");
 
   const handleCopy = async () => {
-    await navigator.clipboard.writeText(command);
-    setHasCopied(true);
+    try {
+      await navigator.clipboard.writeText(command);
+      setStatus("Copied");
+    } catch {
+      setStatus("Select the command to copy it manually.");
+    }
   };
 
   return (
     <div className="command-shell">
       <div className="command-bar">
-        <span>TERMINAL</span>
+        <span role="status">{status || "TERMINAL"}</span>
         <button
           type="button"
           onClick={() => {
             void handleCopy();
           }}
         >
-          {hasCopied ? "Copied" : "Copy command"}
+          Copy command
         </button>
       </div>
-      <code>
-        <span>$</span> {command}
-      </code>
-      <span className="sr-only" aria-live="polite">
-        {hasCopied ? "Docker command copied to clipboard" : ""}
-      </span>
+      <code>{command}</code>
     </div>
   );
 };

@@ -1,13 +1,13 @@
 {
   "contentSource": {
     "repository": "https://github.com/YanivZalach/IceGraph",
-    "tag": "v0.25.3",
-    "commit": "97858232331d5e8c01f52e1797a5e052f1974057"
+    "tag": "v0.26.3",
+    "commit": "5aa5a8d4937e21fbd0eeb2a2ed0d52f5556040e9"
   },
   "captureSource": {
     "url": "https://yanivzalach.github.io/IceGraph/",
-    "description": "Hosted IceGraph demo with mock data, deployed from v0.25.3",
-    "capturedAt": "2026-11-21"
+    "description": "Hosted IceGraph demo with mock data, verified as v0.26.3 in Docs",
+    "capturedAt": "2026-12-19"
   },
   "viewport": {
     "width": 1440,
@@ -17,55 +17,171 @@
     {
       "file": "timeline-hero.webp",
       "view": "Timeline",
-      "route": "/table/timeline?table=default.events (Data overwritten event selected)",
-      "alt": "IceGraph Timeline listing Iceberg table events with row counts, branch lanes, and an open details panel"
+      "route": "/table/timeline?table=default.events&start_snapshot_id=3978455952979011601 (Data overwritten selected)",
+      "alt": "Timeline highlighting a data overwrite on main with two rows added and two removed.",
+      "caption": "Same row count. What changed?",
+      "width": 2790,
+      "height": 1395,
+      "capture": {
+        "tool": "Playwright MCP",
+        "deviceScaleFactor": 3,
+        "format": "Lossless WebP",
+        "clip": {
+          "x": 0,
+          "y": 128,
+          "width": 930,
+          "height": 465
+        }
+      }
+    },
+    {
+      "file": "timeline-hero-mobile.webp",
+      "view": "Timeline",
+      "route": "/table/timeline?table=default.events&start_snapshot_id=3978455952979011601 (Data overwritten selected)",
+      "alt": "Timeline highlighting a data overwrite on main with two rows added and two removed.",
+      "caption": "Same row count. What changed?",
+      "width": 1665,
+      "height": 900,
+      "capture": {
+        "tool": "Playwright MCP",
+        "deviceScaleFactor": 3,
+        "format": "Lossless WebP",
+        "clip": {
+          "x": 0,
+          "y": 212,
+          "width": 555,
+          "height": 300
+        }
+      }
     },
     {
       "file": "graph-drilldown.webp",
       "view": "Graph",
-      "route": "/table/graph opened from the selected Timeline event's View in graph: Snapshot button",
-      "alt": "IceGraph Graph tracing one snapshot from its metadata files through manifests to data files, with a red link marking a deleted file entry"
+      "route": "/table/graph?table=default.events&start_snapshot_id=3978455952979011601 (View in graph, Snapshot, close details, Center graph)",
+      "alt": "IceGraph Graph tracing one snapshot from its metadata files through manifests to data files, with a red link marking a deleted file entry",
+      "caption": "Same row count. What changed?",
+      "width": 4320,
+      "height": 2700,
+      "capture": {
+        "tool": "Playwright MCP",
+        "deviceScaleFactor": 3,
+        "format": "Lossless WebP"
+      }
     },
     {
       "file": "metadata-view.webp",
       "view": "Metadata",
       "route": "/table/metadata?table=default.events (scrolled to Schema and Data organization)",
-      "alt": "IceGraph Metadata view showing the table schema, partitioning, and write sort order"
+      "alt": "IceGraph Metadata view showing the table schema, partitioning, and write sort order",
+      "retainedFrom": "v0.25.3 (unchanged Metadata view, 2026-11-21)",
+      "caption": "How was this table defined?"
     },
     {
       "file": "file-tree-view.webp",
       "view": "File Tree",
-      "route": "/table/filetree?table=default.events (Expand all, partition event_ts_hour = 2025-06-15 11:00 UTC selected, inspector widened and scrolled to the column metrics)",
-      "alt": "IceGraph File Tree with a partition selected and its statistics panel showing file sizes, row and delete counts, and per-column metrics"
+      "route": "/table/filetree?table=default.events&start_snapshot_id=3978455952979011601&filetree_snapshot_id=3978455952979011601&filetree_scope=commit (Expand all, select corrected_purchase Parquet file, widen inspector and scroll to Data-file column metrics)",
+      "alt": "FileTree with the corrected_purchase Parquet file selected, showing data types and sizes for its four columns.",
+      "caption": "Same row count. What changed?",
+      "width": 4320,
+      "height": 2700,
+      "capture": {
+        "tool": "Playwright MCP",
+        "deviceScaleFactor": 3,
+        "format": "Lossless WebP"
+      }
+    },
+    {
+      "file": "file-tree-stats.webp",
+      "view": "File Tree",
+      "route": "/table/filetree?table=default.events&start_snapshot_id=3978455952979011601&filetree_snapshot_id=3978455952979011601&filetree_scope=commit (Expand all, select corrected_purchase Parquet file, stacked inspector scrolled to the column metrics table)",
+      "alt": "FileTree with the corrected_purchase Parquet file selected, showing data types and sizes for its four columns.",
+      "caption": "Same row count. What changed?",
+      "width": 2220,
+      "height": 1200,
+      "capture": {
+        "tool": "Playwright MCP",
+        "deviceScaleFactor": 3,
+        "format": "Lossless WebP",
+        "clip": {
+          "x": 0,
+          "y": 293,
+          "width": 740,
+          "height": 400
+        }
+      },
+      "viewport": {
+        "width": 740,
+        "height": 1000
+      }
     },
     {
       "file": "partition-files-view.webp",
       "view": "Partition Files",
       "route": "/partition/graph?table=default.events&p.event_ts_hour=2025-06-15-11 (latest snapshot)",
-      "alt": "IceGraph Partition Files view showing the latest snapshot, its manifests, and the data files of one partition"
+      "alt": "IceGraph Partition Files view showing the latest snapshot, its manifests, and the data files of one partition",
+      "caption": "Which files belong to this partition?"
     },
     {
       "file": "ai-assistant-view.webp",
       "view": "AI Assistant",
-      "route": "/table/timeline?table=default.events with Ask AI open",
-      "alt": "IceGraph Ask AI window open over the Timeline, with suggested questions and context chips for choosing which table metadata to send"
+      "route": "/table/timeline?table=default.events&start_snapshot_id=3037121856853733940 (Data overwritten selected, Ask AI with snapshots, manifests and data files)",
+      "alt": "Example Ask AI answer showing how an overwrite reduced login rows from two to one and added a purchase, keeping the total at seven.",
+      "caption": "Why did logins drop if the row count stayed the same?",
+      "width": 4320,
+      "height": 2700,
+      "capture": {
+        "tool": "Playwright MCP",
+        "deviceScaleFactor": 3,
+        "format": "Lossless WebP",
+        "description": "Illustrative response authored from demo snapshot 3978455952979011601 and its manifest entries. Only the reply HTML was replaced locally after the scripted response completed.",
+        "panel": {
+          "x": 20,
+          "y": 276,
+          "width": 480,
+          "height": 544
+        }
+      }
     },
     {
       "file": "product-walkthrough.mp4",
       "view": "Timeline to Graph",
-      "route": "/table/timeline?table=default.events, select Data overwritten, View in graph: Snapshot",
+      "route": "/table/timeline?table=default.events&start_snapshot_id=3978455952979011601 (Data overwritten selected) then View in graph, Snapshot and close the details panel",
       "alt": "Short IceGraph walkthrough selecting an Iceberg table event in Timeline and continuing into Graph for detailed investigation",
       "capture": {
         "tool": "Playwright MCP",
-        "method": "Playwright JPEG screenshots (quality 95) sampled near 12 fps, drawn to a 1920 by 1200 canvas and encoded with Chromium MediaRecorder (video/mp4;codecs=avc1.42E01E). Graph loading frames are cut so the video moves from the selected Timeline event straight to the settled Graph.",
+        "method": "Playwright JPEG screenshots at quality 95 sampled near 12 fps, encoded with Chromium MediaRecorder from a 1920 by 1200 canvas.",
         "width": 1920,
         "height": 1200,
         "targetFrameRate": 30,
-        "measuredAverageFrameRate": 26.78,
-        "durationSeconds": 13.77,
+        "measuredAverageFrameRate": 10.75,
+        "durationSeconds": 14.19,
         "codec": "H.264",
         "requestedBitRate": 16000000
-      }
+      },
+      "caption": "Timeline to Graph"
+    },
+    {
+      "file": "timeline-overview.webp",
+      "view": "Timeline",
+      "route": "/table/timeline?table=default.events&start_snapshot_id=3037121856853733940 (Data overwritten selected, Table state expanded)",
+      "alt": "Timeline comparing the previous snapshot with the overwrite. Both have seven rows. Data files increased from six to seven.",
+      "caption": "Same row count. What changed?"
+    },
+    {
+      "file": "product-walkthrough-poster.webp",
+      "view": "Timeline",
+      "route": "/table/timeline?table=default.events&start_snapshot_id=3978455952979011601",
+      "alt": "Timeline with six events, including the overwrite on main.",
+      "caption": "Timeline of default.events"
+    },
+    {
+      "file": "../../og.png",
+      "view": "Marketing site hero",
+      "route": "/IceGraph-Site/",
+      "width": 1200,
+      "height": 630,
+      "alt": "IceGraph read-only Apache Iceberg debugger and a Timeline overwrite example.",
+      "caption": "Debug Apache Iceberg down to the file."
     }
   ]
 }

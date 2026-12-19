@@ -1,32 +1,35 @@
+import { useState } from "react";
+import BackendPicker from "./components/BackendPicker";
 import Footer from "./components/Footer";
 import SiteHeader from "./components/SiteHeader";
 import GetStartedSection from "./sections/GetStartedSection";
 import HeroSection from "./sections/HeroSection";
 import ProductStorySection from "./sections/ProductStorySection";
-import SafetySection from "./sections/SafetySection";
-import ScopeSection from "./sections/ScopeSection";
-import ValueSection from "./sections/ValueSection";
+import { backends, type Backend } from "./shared/backends";
 
-const App = () => (
-  <div className="site-shell">
-    <SiteHeader />
-    <main id="top">
-      <HeroSection />
-      <div className="signal-strip" aria-label="IceGraph investigation flow">
-        <p>ORIENT WITH THE TIMELINE</p>
-        <span aria-hidden="true">→</span>
-        <p>ISOLATE THE CHANGE</p>
-        <span aria-hidden="true">→</span>
-        <p>DRILL INTO THE GRAPH</p>
-      </div>
-      <ValueSection />
-      <ProductStorySection />
-      <SafetySection />
-      <GetStartedSection />
-      <ScopeSection />
-    </main>
-    <Footer />
-  </div>
-);
-
+const App = () => {
+  const [backend, setBackend] = useState<Backend>("Spark Connect");
+  const selectBackend = (name: Backend): void => {
+    setBackend(name);
+  };
+  return (
+    <div className="site-shell">
+      <SiteHeader />
+      <main id="top">
+        <HeroSection />
+        <section className="connection" aria-label="Supported backends">
+          <div>
+            <p className="section-kicker">Connect with</p>
+            <BackendPicker backend={backend} onSelect={selectBackend} />
+          </div>
+          <p aria-live="polite">{backends[backend].description}</p>
+          <a href="#start">Get IceGraph ↓</a>
+        </section>
+        <ProductStorySection />
+        <GetStartedSection backend={backend} onSelect={selectBackend} />
+      </main>
+      <Footer />
+    </div>
+  );
+};
 export default App;
