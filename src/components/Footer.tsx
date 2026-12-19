@@ -31,7 +31,7 @@ const Footer = () => (
           </a>
         ))}
       </nav>
-      <p>Read-only Apache Iceberg visibility.</p>
+      <p>Read-only · Iceberg v1, v2, v3</p>
     </div>
   </footer>
 );

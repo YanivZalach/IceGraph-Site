@@ -8,8 +8,7 @@ const SiteHeader = () => (
       <span>IceGraph</span>
     </a>
     <nav className="nav-links" aria-label="Primary navigation">
-      <a href="#why">Why IceGraph</a>
-      <a href="#product">Product</a>
+      <a href="#product">Explore views</a>
       <a href="#start">Get started</a>
       <a className="nav-cta" href={LIVE_DEMO_URL}>
         Open live demo <span aria-hidden="true">↗</span>

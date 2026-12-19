@@ -23,23 +23,33 @@
     />
     <link rel="manifest" href="%BASE_URL%site.webmanifest" />
     <link rel="canonical" href="https://yanivzalach.github.io/IceGraph-Site/" />
-    <title>IceGraph | Apache Iceberg Metadata Visualizer</title>
+    <title>IceGraph | Apache Iceberg Debugger and Metadata Visualizer</title>
     <meta
       name="description"
-      content="Understand how your Apache Iceberg table became what it is. Explore its history in the Timeline, then drill into snapshots, manifests, and files."
+      content="Trace Apache Iceberg commits from Timeline to Graph with IceGraph, a read-only metadata debugger for Spark Connect, DuckDB and PyIceberg."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="IceGraph Timeline showing an Apache Iceberg overwrite with two rows added and two removed."
+    />
+    <meta
+      name="twitter:image:alt"
+      content="IceGraph Timeline showing an Apache Iceberg overwrite with two rows added and two removed."
+    />
     <meta
       property="og:url"
       content="https://yanivzalach.github.io/IceGraph-Site/"
     />
     <meta
       property="og:title"
-      content="IceGraph | See how your Iceberg table became what it is"
+      content="IceGraph | Debug Apache Iceberg down to the file"
     />
     <meta
       property="og:description"
-      content="Understand how your Apache Iceberg table became what it is. Explore its history in the Timeline, then drill into snapshots, manifests, and files."
+      content="Trace Apache Iceberg commits from Timeline to Graph with IceGraph, a read-only metadata debugger for Spark Connect, DuckDB and PyIceberg."
     />
     <meta
       property="og:image"
@@ -48,11 +58,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="IceGraph | Apache Iceberg Metadata Visualizer"
+      content="IceGraph | Apache Iceberg Debugger and Metadata Visualizer"
     />
     <meta
       name="twitter:description"
-      content="Understand how your Apache Iceberg table became what it is. Explore its history in the Timeline, then drill into snapshots, manifests, and files."
+      content="Trace Apache Iceberg commits from Timeline to Graph with IceGraph, a read-only metadata debugger for Spark Connect, DuckDB and PyIceberg."
     />
     <meta
       name="twitter:image"
@@ -64,7 +74,9 @@
         "@type": "SoftwareApplication",
         "name": "IceGraph",
         "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Docker",
+        "operatingSystem": ["Windows", "macOS", "Linux"],
+        "softwareVersion": "0.26.3",
+        "downloadUrl": "https://github.com/YanivZalach/IceGraph/releases/tag/v0.26.3",
         "description": "Interactive, read-only debugger and visualizer for Apache Iceberg table metadata.",
         "url": "https://yanivzalach.github.io/IceGraph-Site/",
         "softwareHelp": "https://yanivzalach.github.io/IceGraph/docs",
