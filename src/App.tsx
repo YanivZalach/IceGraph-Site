@@ -2,6 +2,7 @@ import { useState } from "react";
 import BackendPicker from "./components/BackendPicker";
 import Footer from "./components/Footer";
 import SiteHeader from "./components/SiteHeader";
+import AgentSection from "./sections/AgentSection";
 import GetStartedSection from "./sections/GetStartedSection";
 import HeroSection from "./sections/HeroSection";
 import ProductStorySection from "./sections/ProductStorySection";
@@ -26,6 +27,7 @@ const App = () => {
           <a href="#start">Get IceGraph ↓</a>
         </section>
         <ProductStorySection />
+        <AgentSection />
         <GetStartedSection backend={backend} onSelect={selectBackend} />
       </main>
       <Footer />

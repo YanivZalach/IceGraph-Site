@@ -175,6 +175,28 @@
       "caption": "Timeline of default.events"
     },
     {
+      "file": "agent-timeline.webp",
+      "view": "Timeline",
+      "route": "/table/timeline?table=sales.orders (delete event selected through timeline_event, from the link the agent returned)",
+      "alt": "IceGraph Timeline of sales.orders with the agent’s finding selected: data deleted, 1,260 rows removed.",
+      "caption": "Example with Claude Code",
+      "width": 1737,
+      "height": 654,
+      "source": "Local IceGraph v0.26.3 with the PyIceberg backend and a generated sales.orders table. The question and answer beside it are shortened from a real Claude Code run with the IceGraph skill.",
+      "capturedAt": "2026-12-23",
+      "capture": {
+        "tool": "Playwright MCP",
+        "deviceScaleFactor": 3,
+        "format": "WebP, quality 0.92",
+        "clip": {
+          "x": 21,
+          "y": 136,
+          "width": 579,
+          "height": 218
+        }
+      }
+    },
+    {
       "file": "../../og.png",
       "view": "Marketing site hero",
       "route": "/IceGraph-Site/",

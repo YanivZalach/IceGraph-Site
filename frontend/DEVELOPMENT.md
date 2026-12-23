@@ -11,10 +11,11 @@ This frontend is a single-page marketing site for IceGraph. It sends visitors to
 1. Hero: a direct product definition, the problem in one line, demo and GitHub calls to action, and a dominant real product visual.
 2. Problem: concise recognition of why snapshots, manifests, delete files, and table evolution are hard to inspect manually.
 3. Product views: Timeline first as the high-level history, Graph second as its drill-down, then Partition Files as the Graph's current-state workflow (one partition at one snapshot), then the optional AI assistant, then Metadata and File Tree as supporting context. Each view is led by a real visual and one question it answers.
-4. Production safety: read-only behavior and the recommendation to use a read-only Spark Connect identity.
-5. Get started: a one-click-copy Docker command and a path to Python client and CLI documentation.
-6. Scope: Spark Connect only and Iceberg table format versions 1, 2, and 3.
-7. Footer: demo, GitHub, docs, Docker Hub, PyPI, and roadmap links.
+4. AI agents: the IceGraph skill, read-only access through IceGraph, one example with a real Timeline capture, and a link to the setup docs. Keep it distinct from the in-app Ask AI.
+5. Production safety: read-only behavior and the recommendation to use a read-only Spark Connect identity.
+6. Get started: a one-click-copy Docker command and a path to Python client and CLI documentation.
+7. Scope: Spark Connect only and Iceberg table format versions 1, 2, and 3.
+8. Footer: demo, GitHub, docs, Docker Hub, PyPI, and roadmap links.
 
 ## Product operation to communicate
 

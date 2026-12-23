@@ -43,6 +43,7 @@ Present the Timeline as the primary orientation view. It explains what happened 
 - Partition Files lists every data and delete file of one partition at one snapshot (the latest by default), with the manifests that point to them.
 - An optional AI assistant (Ask AI) answers questions about a table using the metadata context the user selects. It is off by default and turns on only when the server is configured with both an OpenAI-compatible API endpoint and a model. The hosted demo shows scripted replies.
 - The Python client and CLI provide scripted access to tables, snapshots, and graph data.
+- The IceGraph skill lets a coding agent (Claude Code or any agent that can follow a SKILL.md) inspect tables through the CLI and reply with links into the UI. Say access is read-only through IceGraph, not that the agent cannot change tables: it may have other tools. This is separate from Ask AI.
 - IceGraph supports Spark Connect and Iceberg table format versions 1, 2, and 3.
 - Production deployments should use a read-only Spark Connect identity.
 

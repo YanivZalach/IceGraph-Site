@@ -319,7 +319,8 @@ h2 {
 .investigation,
 .setup,
 dialog,
-.preview {
+.preview,
+.agent-demo {
   background: #0c1522;
   border: 1px solid #314960;
   border-radius: 17px;
@@ -538,6 +539,42 @@ video {
   width: 300%;
   transform: translate(-1.38889%, -30.66667%);
 }
+.agent {
+  border-top: 1px solid var(--line);
+}
+.agent .button {
+  margin-top: 26px;
+}
+.agent-demo {
+  margin: 0;
+}
+.agent-demo .window-bar {
+  min-height: 44px;
+}
+.agent-chat {
+  display: grid;
+  gap: 16px;
+  padding: 24px 20px 14px;
+}
+.story .agent-chat p {
+  color: #eef8ff;
+}
+.story .agent-chat .agent-question {
+  justify-self: end;
+  max-width: 88%;
+  padding: 10px 16px;
+  border-radius: 12px 12px 3px;
+  background: #153451;
+}
+.story .agent-chat .agent-source {
+  color: var(--accent);
+  font: 12px var(--mono);
+}
+.agent-demo img {
+  width: 100%;
+  height: auto;
+  border-top: 1px solid var(--line);
+}
 .format-name {
   display: block;
 }
@@ -708,7 +745,8 @@ body:has(dialog[open]) {
     gap: 12px;
     font-size: 13px;
   }
-  .nav-links a:first-child {
+  .nav-links a[href="#product"],
+  .nav-links a[href="#agents"] {
     display: none;
   }
   .nav-cta {
